@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://nomad-travel.tours/sitemap.xml
+
+# AI-readable summary of the site: https://nomad-travel.tours/llms.txt (full programmes: /llms-full.txt)

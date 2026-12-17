@@ -1,0 +1,47 @@
+# Nomad Travel
+
+> Nomad Travel is a small tour company from Bishkek, Kyrgyzstan. It runs small-group tours across Kyrgyzstan in 2027 with local guides, fixed departure dates and prices in US dollars.
+
+Website: https://nomad-travel.tours/ (the site is available in 8 languages; the root URL is English). Locations shown on the site: Bishkek, Karakol, Issyk-Kul.
+
+## Tours 2027
+
+All tours start in Bishkek. Prices are in US dollars, per person. "Early Bird" applies to each departure date separately: the first 2 guests on the winter freeride tour and the first 6 guests on every other tour who pay the $300 deposit; after that the standard price applies.
+
+- [Expedition Freeride](https://nomad-travel.tours/en/#tours): 8 days / 7 nights, Tian Shan backcountry. Months: February, December. Group: One group: 4 riders + 1 guide. Early Bird $2190, standard $2490. Departures: February 6–13; February 20–27; December 4–11; December 18–25.
+- [Spring Colors of Kyrgyzstan](https://nomad-travel.tours/en/#tours): 7 days / 6 nights, Tian Shan · poppy fields. Months: May. Group: Mini-group up to 12 people (Mercedes-Benz Sprinter). Early Bird $1050, standard $1300. Departures: May 1–7; May 15–21.
+- [Legends & Lakes of Kyrgyzstan](https://nomad-travel.tours/en/#tours): 8 days / 7 nights, Jailoo · high passes · lakes. Months: June. Group: Mini-group up to 12 people (Mercedes-Benz Sprinter). Early Bird $1180, standard $1420. Departures: June 12–19; June 19–26.
+- [The Nomad's Trail](https://nomad-travel.tours/en/#tours): 10 days / 9 nights, Song-Kul · Kel-Suu · Ala-Kul · Issyk-Kul. Months: July, August, September. Group: Mini-group up to 12 people (Mercedes-Benz Sprinter + 4×4 mountain vehicles). Early Bird $1430, standard $1700. Departures: July 2–11; July 16–25; August 6–15; August 20–29; September 3–12; September 17–26.
+- [4×4 Off-Road Expedition](https://nomad-travel.tours/en/#tours): 10 days / 9 nights, Song-Kul · Kel-Suu · Ala-Kul · Issyk-Kul. Months: October. Group: Prepared 4×4 vehicles, 4 guests per car. Early Bird $1580, standard $1850. Departures: October 1–10; October 15–24.
+
+## How to book
+
+- Booking needs a $300 deposit; the rest is paid in cash on arrival in Bishkek.
+- WhatsApp: +996 990 569 369 (https://wa.me/996990569369)
+- Telegram: @Airrrro (https://t.me/Airrrro)
+- Custom routes (your dates, group size, pace and interests) are also possible: write on WhatsApp.
+
+## What is included
+
+General statement from the site; the exact list differs by tour (see llms-full.txt or each tour's card on the site).
+
+- Airport welcome and farewell, all transfers and experienced guides throughout the route.
+- 4★ hotels in Bishkek, guesthouses and yurt camps.
+- Meals per itinerary, entrance fees, key excursions, horse riding, boat trips, a lake cruise and an ethno show.
+- Not included: flights, insurance, souvenirs, optional activities and a few lunches/dinners at certain locations.
+
+## Pages by language
+
+- [English](https://nomad-travel.tours/en/)
+- [Russian](https://nomad-travel.tours/ru/)
+- [Chinese](https://nomad-travel.tours/zh/)
+- [Arabic](https://nomad-travel.tours/ar/)
+- [German](https://nomad-travel.tours/de/)
+- [French](https://nomad-travel.tours/fr/)
+- [Korean](https://nomad-travel.tours/ko/)
+- [Japanese](https://nomad-travel.tours/ja/)
+
+## Optional
+
+- [Full day-by-day programmes (English)](https://nomad-travel.tours/llms-full.txt)
+- [Sitemap](https://nomad-travel.tours/sitemap.xml)
