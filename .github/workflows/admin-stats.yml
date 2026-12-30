@@ -1,0 +1,42 @@
+name: Статистика админки
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  id-token: write
+  pages: write
+concurrency: admin-stats
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - id: google
+        uses: google-github-actions/auth@9f7340860df7cdfaba9f643d21e26ff0024a5e77 # v3.1.0
+        with:
+          workload_identity_provider: ${{ vars.GCP_PROVIDER }}
+          service_account: ${{ vars.GCP_SERVICE_ACCOUNT }}
+          token_format: access_token
+          access_token_scopes: https://www.googleapis.com/auth/analytics.readonly
+          create_credentials_file: false
+      - run: python3 .github/admin/ga_export.py
+        env:
+          GA_TOKEN: ${{ steps.google.outputs.access_token }}
+      - run: node .github/admin/build_admin.mjs .
+        env:
+          NOMAD_ADMIN_PASSWORD: ${{ secrets.NOMAD_ADMIN_PASSWORD }}
+      - name: Выложить
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add admin
+          git commit -m 'Обновление статистики /admin/'
+          git pull --rebase
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
