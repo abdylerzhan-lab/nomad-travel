@@ -183,6 +183,11 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nomad-travel.tours/ru/guides/kyrgyzstan-from-moscow/"/>
   </url>
   <url>
+    <loc>https://nomad-travel.tours/ru/guides/issyk-kul-north-or-south-shore/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://nomad-travel.tours/ru/guides/issyk-kul-north-or-south-shore/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nomad-travel.tours/ru/guides/issyk-kul-north-or-south-shore/"/>
+  </url>
+  <url>
     <loc>https://nomad-travel.tours/en/guides/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://nomad-travel.tours/en/guides/"/>
     <xhtml:link rel="alternate" hreflang="ru" href="https://nomad-travel.tours/ru/guides/"/>
