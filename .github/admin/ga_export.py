@@ -4,7 +4,10 @@ P="properties/568567110"; START="2026-12-09"
 now=datetime.datetime.utcnow()+datetime.timedelta(hours=6)
 R=[{"startDate":"today","endDate":"today","name":"d1"},{"startDate":"6daysAgo","endDate":"today","name":"d7"},{"startDate":"29daysAgo","endDate":"today","name":"d30"},{"startDate":START,"endDate":"today","name":"all"}]
 T=["activeUsers","newUsers","sessions","screenPageViews","averageSessionDuration","engagementRate"]
+# Эржан 30.12.2026: заходы из Кыргызстана в отчётах не показывать.
+NOKG={"notExpression":{"filter":{"fieldName":"country","stringFilter":{"value":"Kyrgyzstan"}}}}
 def rep(dims,mets,ranges,**k):
+    f=k.pop("dimensionFilter",None); k["dimensionFilter"]={"andGroup":{"expressions":[NOKG,f]}} if f else NOKG
     body=dict(dateRanges=ranges,dimensions=[{"name":d} for d in dims],metrics=[{"name":m} for m in mets],limit=2000,**k)
     q=urllib.request.Request(f"https://analyticsdata.googleapis.com/v1beta/{P}:runReport",json.dumps(body).encode(),{"Authorization":"Bearer "+os.environ["GA_TOKEN"],"Content-Type":"application/json"})
     x=json.load(urllib.request.urlopen(q,timeout=60))

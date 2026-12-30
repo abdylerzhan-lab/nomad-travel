@@ -40,7 +40,7 @@ footer{color:var(--mute);font-size:14px}footer p{margin:0 0 8px;max-width:75ch}
 <div class="band"><div class="in"><dl id="k"></dl></div></div>
 <div class="band"><main class="in" id="m"></main></div>
 <div class="band"><footer class="in"><details><summary>Таблица по дням</summary><table id="t"></table></details>
-<p id="note"></p><p>Посетитель считается один раз за период, даже если заходил несколько раз. Твои собственные заходы тоже попадают в счёт. Малые числа меняются быстро, поэтому выводы лучше делать по 30 дням.</p></footer></div>
+<p id="note"></p><p>Посетитель считается один раз за период, даже если заходил несколько раз. Заходы из Кыргызстана не показаны. Малые числа меняются быстро, поэтому выводы лучше делать по 30 дням.</p></footer></div>
 <script>{
 const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const back=(type,codes)=>{const m={};try{const e=new Intl.DisplayNames('en',{type}),r=new Intl.DisplayNames('ru',{type});for(const c of codes)try{const n=e.of(c);if(n!==c&&!m[n])m[n]=r.of(c)}catch{}}catch{}return m};
